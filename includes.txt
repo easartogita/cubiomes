@@ -333,6 +333,7 @@
 --include-function getMineshafts
 --include-function getOreConfig
 --include-function getOreVeinBlockAt
+--include-function getOreVeinStrengthAt
 --include-function getParaDescent
 --include-function getParaRange
 --include-function getPopulationSeed
